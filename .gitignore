@@ -1,0 +1,15 @@
+# Jupyter / IPython
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Archivos temporales de Office / Windows
+~$*
+Thumbs.db
+desktop.ini
+
+# Entornos virtuales
+.venv/
+venv/
+env/
