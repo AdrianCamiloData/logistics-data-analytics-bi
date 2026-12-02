@@ -42,3 +42,128 @@ logistics-data-analytics-bi/
 │       └── Flota.png                                   # Vista de Vehículos y Mantenimiento
 ├── .gitignore
 └── README.md
+
+
+
+🧩 Modelo de Datos y Diagrama Entidad-Relación (logistics_db)
+El modelo analítico implementa un Esquema Constelación (Galaxy Schema) que integra 4 tablas de hechos (loads, trips, fuel_purchases, maintenance_records) y 4 tablas de dimensiones (Date_Table, trucks, drivers, routes) bajo relaciones 1:* de filtro único:
+
+
+erDiagram
+    %% Relaciones Principales
+    CUSTOMERS ||--o{ LOADS : "places (customer_id)"
+    ROUTES ||--o{ LOADS : "defines (route_id)"
+    LOADS ||--|| TRIPS : "generates (load_id)"
+    
+    DRIVERS ||--o{ TRIPS : "operates (driver_id)"
+    TRUCKS ||--o{ TRIPS : "assigned (truck_id)"
+    TRAILERS ||--o{ TRIPS : "attached (trailer_id)"
+    
+    %% Relaciones Operativas y Transaccionales
+    TRIPS ||--o{ FUEL_PURCHASES : "incurs (trip_id)"
+    TRUCKS ||--o{ MAINTENANCE_RECORDS : "undergoes (truck_id)"
+    TRIPS ||--o{ DELIVERY_EVENTS : "tracks (trip_id)"
+    FACILITIES ||--o{ DELIVERY_EVENTS : "occurs_at (facility_id)"
+    TRIPS ||--o{ SAFETY_INCIDENTS : "records (trip_id)"
+    
+    %% Relaciones de Métricas Agregadas
+    DRIVERS ||--o{ DRIVER_MONTHLY_METRICS : "summarizes (driver_id)"
+    TRUCKS ||--o{ TRUCK_UTILIZATION_METRICS : "summarizes (truck_id)"
+
+    %% Definición de Entidades y Llaves
+    CUSTOMERS {
+        string customer_id PK
+    }
+    ROUTES {
+        string route_id PK
+    }
+    LOADS {
+        string load_id PK
+        string customer_id FK
+        string route_id FK
+    }
+    DRIVERS {
+        string driver_id PK
+    }
+    TRUCKS {
+        string truck_id PK
+    }
+    TRAILERS {
+        string trailer_id PK
+    }
+    TRIPS {
+        string trip_id PK
+        string load_id FK
+        string driver_id FK
+        string truck_id FK
+        string trailer_id FK
+    }
+    FUEL_PURCHASES {
+        string fuel_purchase_id PK
+        string trip_id FK
+    }
+    MAINTENANCE_RECORDS {
+        string maintenance_id PK
+        string truck_id FK
+    }
+    FACILITIES {
+        string facility_id PK
+    }
+    DELIVERY_EVENTS {
+        string event_id PK
+        string load_id FK
+        string trip_id FK
+        string facility_id FK
+    }
+    SAFETY_INCIDENTS {
+        string incident_id PK
+        string trip_id FK
+    }
+    DRIVER_MONTHLY_METRICS {
+        string driver_id PK_FK
+        string month PK_FK
+    }
+    TRUCK_UTILIZATION_METRICS {
+        string truck_id PK_FK
+        string month PK_FK
+    }
+
+
+
+🛠️ Stack Tecnológico y Métricas Clave (DAX)
+Procesamiento y Limpieza (Python / Pandas): Estandarización de fechas, control de valores nulos y validación de integridad referencial antes de la carga analítica.
+
+Consultas Relacionales (MySQL): Extracción de KPIs operativos, rankings de rutas, consumo por unidad y tiempos de mantenimiento en sql/Consultas.sql.
+
+Capa Semántica y Visualización (Power BI / DAX):
+
+Rentabilidad: Margen_Operativo, Margen_%, Total Revenue, Costos_Operativos_Totales.
+
+Eficiencia Unitaria: Ingreso_Por_Milla, Costo_Por_Milla, Total Distance.
+
+Inteligencia de Tiempo (MoM): Costo_Mes_Anterior, Costo_Mes_Anterior %.
+
+Disponibilidad de Flota: Cantidad_Flota, Camiones_Activos, Camiones_En_Mantenimiento, Camiones_Estado_Inactivo y subtítulos dinámicos (Subtitulo Flota).
+
+Visualizaciones del Dashboard (Power BI)
+1. Resumen Ejecutivo (General Overview)
+2. Rutas y Operaciones (Routes Overview)
+3. Desempeño de Conductores (Drivers Overview)
+4. Vehículos y Mantenimiento de Flota (Vehicle Overview)
+
+
+🚀 Cómo Reproducir este Proyecto
+1.  Clonar el repositorio: 
+
+git clone [https://github.com/AdrianCamiloData/logistics-data-analytics-bi.git](https://github.com/AdrianCamiloData/logistics-data-analytics-bi.git)
+cd logistics-data-analytics-bi
+
+
+2. Explorar el modelo SQL: Consulta sql/DATABASE_SCHEMA.txt para revisar la estructura de logistics_db y ejecuta sql/Consultas.sql en tu entorno MySQL (puedes ver los resultados comentados en docs/Consultas_Sql.pdf).
+
+3. Ejecutar los Notebooks: Abre los archivos en notebooks/ desde JupyterLab o VS Code para replicar la limpieza de datos y el análisis exploratorio.
+
+4. Explorar el Dashboard: Abre visualizations/Power_BI/Visualisaciones.pbix en Power BI Desktop y consulta docs/Arquitectura_Metricas_Logistica_PowerBI.pdf para ver el diccionario completo de datos y medidas DAX.
+
+👤 Autor
+Adrián Camilo Jiménez Acevedo — Data Analyst (SQL | Python | Power BI | Excel)
