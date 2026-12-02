@@ -44,11 +44,11 @@ logistics-data-analytics-bi/
 └── README.md
 
 
+## 🧩 Modelo de Datos y Diagrama Entidad-Relación (`logistics_db`)
 
-🧩 Modelo de Datos y Diagrama Entidad-Relación (logistics_db)
-El modelo analítico implementa un Esquema Constelación (Galaxy Schema) que integra 4 tablas de hechos (loads, trips, fuel_purchases, maintenance_records) y 4 tablas de dimensiones (Date_Table, trucks, drivers, routes) bajo relaciones 1:* de filtro único:
+El modelo analítico implementa un **Esquema Constelación (Galaxy Schema)** que integra **4 tablas de hechos** (`loads`, `trips`, `fuel_purchases`, `maintenance_records`) y **4 tablas de dimensiones** (`Date_Table`, `trucks`, `drivers`, `routes`) bajo relaciones `1:*` de filtro único:
 
-
+```mermaid
 erDiagram
     %% Relaciones Principales
     CUSTOMERS ||--o{ LOADS : "places (customer_id)"
@@ -127,8 +127,7 @@ erDiagram
         string truck_id PK_FK
         string month PK_FK
     }
-
-
+```
 
 🛠️ Stack Tecnológico y Métricas Clave (DAX)
 Procesamiento y Limpieza (Python / Pandas): Estandarización de fechas, control de valores nulos y validación de integridad referencial antes de la carga analítica.
