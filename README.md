@@ -23,7 +23,7 @@ Proyecto integral de análisis de datos e inteligencia de negocios enfocado en l
 logistics-data-analytics-bi/
 ├── cleaned_data/                                       # Datasets procesados y listos para análisis y BI
 ├── docs/                                               # Documentación técnica y funcional
-│   ├── Arquitectura_Metricas_Logistica_PowerBI.docx    # Modelo constelación, diccionario de datos y catálogo DAX
+│   ├── Arquitectura_Metricas_Logistica_PowerBI.pdf     # Modelo constelación, diccionario de datos y catálogo DAX
 │   └── Consultas_Sql.pdf                               # Reporte detallado de consultas SQL y hallazgos
 ├── notebooks/                                          # Procesamiento y análisis exploratorio en Python
 │   ├── data_cleaning.ipynb                             # Pipeline de limpieza, imputación y validación
@@ -33,6 +33,12 @@ logistics-data-analytics-bi/
 │   ├── DATABASE_SCHEMA.txt                             # Definición de tablas, llaves y tipos de datos
 │   ├── Consultas.sql                                   # Consultas de negocio, agregaciones y KPIs
 │   └── er_diagram.mmd                                  # Código fuente del diagrama Entidad-Relación
-├── visualizations/                                     # Capturas de dashboards y gráficos exportados
+├── visualizations/                                     # Reporte interactivo y capturas de Power BI
+│   └── Power_BI/
+│       ├── Visualisaciones.pbix                        # Archivo fuente del informe en Power BI
+│       ├── Strata Logistics Dashboard.png              # Vista de Resumen Ejecutivo
+│       ├── Rutas_Operaciones.png                       # Vista de Rutas y Operaciones
+│       ├── Conductores.png                             # Vista de Desempeño de Conductores
+│       └── Flota.png                                   # Vista de Vehículos y Mantenimiento
 ├── .gitignore
 └── README.md
