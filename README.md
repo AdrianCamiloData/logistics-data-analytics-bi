@@ -128,7 +128,6 @@ erDiagram
         string month PK
     }
 ```
-
 🛠️ Stack Tecnológico y Métricas Clave (DAX)
 Procesamiento y Limpieza (Python / Pandas): Estandarización de fechas, control de valores nulos y validación de integridad referencial antes de la carga analítica.
 
