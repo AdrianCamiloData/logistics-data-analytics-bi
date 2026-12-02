@@ -120,12 +120,12 @@ erDiagram
         string trip_id FK
     }
     DRIVER_MONTHLY_METRICS {
-        string driver_id PK_FK
-        string month PK_FK
+        string driver_id PK
+        string month PK
     }
     TRUCK_UTILIZATION_METRICS {
-        string truck_id PK_FK
-        string month PK_FK
+        string truck_id PK
+        string month PK
     }
 ```
 
