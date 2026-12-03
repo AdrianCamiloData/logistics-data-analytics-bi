@@ -46,7 +46,7 @@ logistics-data-analytics-bi/
 
 ## 🧩 Modelo de Datos y Diagrama Entidad-Relación (`logistics_db`)
 
-El modelo analítico implementa un **Esquema Constelación (Galaxy Schema)** que integra **4 tablas de hechos** (`loads`, `trips`, `fuel_purchases`, `maintenance_records`) y **4 tablas de dimensiones** (`Date_Table`, `trucks`, `drivers`, `routes`) bajo relaciones `1:*` de filtro único:
+El repositorio documenta las **14 entidades** del modelo relacional transaccional (`logistics_db`) y su integración analítica en Power BI mediante un **Esquema Constelación (Galaxy Schema)** compuesto por **4 tablas de hechos principales** (`loads`, `trips`, `fuel_purchases`, `maintenance_records`) y **4 tablas de dimensiones** (`Date_Table`, `trucks`, `drivers`, `routes`) bajo relaciones `1:*` de filtro único:
 
 ```mermaid
 erDiagram
