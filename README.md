@@ -19,7 +19,7 @@ Proyecto integral de análisis de datos e inteligencia de negocios enfocado en l
 
 ## 🗂️ Estructura del Repositorio
 
-```text
+``` text
 logistics-data-analytics-bi/
 ├── cleaned_data/                                       # Datasets procesados y listos para análisis y BI
 ├── docs/                                               # Documentación técnica y funcional
@@ -42,7 +42,7 @@ logistics-data-analytics-bi/
 │       └── Flota.png                                   # Vista de Vehículos y Mantenimiento
 ├── .gitignore
 └── README.md
-
+```
 
 ## 🧩 Modelo de Datos y Diagrama Entidad-Relación (`logistics_db`)
 
@@ -128,7 +128,7 @@ erDiagram
         string month FK
     }
 ```
-🛠️ Stack Tecnológico y Métricas Clave (DAX)
+## 🛠️ Stack Tecnológico y Métricas Clave (DAX)
 Procesamiento y Limpieza (Python / Pandas): Estandarización de fechas, control de valores nulos y validación de integridad referencial antes de la carga analítica.
 
 Consultas Relacionales (MySQL): Extracción de KPIs operativos, rankings de rutas, consumo por unidad y tiempos de mantenimiento en sql/Consultas.sql.
@@ -153,7 +153,7 @@ Visualizaciones del Dashboard (Power BI)
 🚀 Cómo Reproducir este Proyecto
 1.  Clonar el repositorio: 
 
-git clone [https://github.com/AdrianCamiloData/logistics-data-analytics-bi.git](https://github.com/AdrianCamiloData/logistics-data-analytics-bi.git)
+git clone ``` [https://github.com/AdrianCamiloData/logistics-data-analytics-bi.git](https://github.com/AdrianCamiloData/logistics-data-analytics-bi.git) ```
 cd logistics-data-analytics-bi
 
 
