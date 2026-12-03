@@ -15,6 +15,20 @@ Proyecto integral de análisis de datos e inteligencia de negocios enfocado en l
 * **Control de Costos de Flota:** Analizar el impacto de la antigüedad de los camiones (`model_year`) sobre los costos de mantenimiento (`parts_cost`, `labor_cost`), horas inactivas en taller (`downtime_hours`) y gasto mensual en combustible.
 * **Eficiencia Operativa de Conductores:** Monitorear el rendimiento de combustible (`average_mpg`) y las horas de inactividad en ralentí (`idle_time_hours`) para detectar oportunidades de ahorro operativo.
 
+### 🗺️ Rentabilidad por Ruta y Operaciones (2022–2024)
+- **Ingresos y Margen:** Sobre **58 rutas activas**, los ingresos totales oscilaron entre **$98.908 mill.** (2023) y **$99.922 mill.** (2022), cerrando en **$99.791 mill.** en 2024 con un resultado tras costos directos de **$97.34 mill.** y margen de **2.46%** (frente a **2.68%** en 2022).
+- **Eficiencia por Milla y Distancia:** El ingreso por milla se mantuvo estable entre **$2.442** y **$2.447**, mientras el costo por milla descendió de **$0.0182** (2022) a **$0.0155** (2024), con una distancia promedio por envío de **1.423–1.438 mil** millas.
+- **Rutas de Mayor Ingreso:** Destacan `Charlotte → Portland` (**$3.69 mill.** en 2022 y **$3.83 mill.** en 2024) y `Seattle → Charlotte` (**$3.79 mill.** en 2023), confirmando que los trayectos de mayor distancia concentran los mayores ingresos y volúmenes de envío.
+
+### 👨‍✈️ Desempeño de Conductores y Cumplimiento (2022–2024)
+- **Cumplimiento y Volumen de Envíos:** Se sostiene una tasa de cumplimiento del **100.00%** (**0 envíos no completados**) sobre **28,589** envíos en 2022, **28,165** en 2023 y **28,656** en 2024.
+- **Ingreso y Millaje Promedio:** Cada conductor registra en promedio entre **$659.39 mil** y **$666.15 mil** en ingresos y entre **269.98 mil** y **272.58 mil** millas por año.
+- **Ingresos Totales vs. Eficiencia por Milla:** Encabezan los ingresos totales **Mary Williams** ($1,722,044.68 en 2022), **John Thomas** ($1,715,982.16 en 2023) y **Thomas Gonzalez** ($1,892,122.97 en 2024), mientras que el liderazgo en ingreso por milla recae en **John Davis** (2022), **Richard Miller** (2023) y **James Martin** (2024).
+- 
+### 🚛 Rentabilidad y Costos de Flota Activa (2022–2024)
+- **Evolución de Costos (92 camiones activos):** El costo operativo total pasó de **$2.166 mill.** en 2022 y **$2.164 mill.** en 2023 a **$1.996 mill.** en 2024, apoyado en la reducción del gasto en combustible de **$727.94 mil** (2022) a **$617.03 mil** (2024).
+- **Peso del Mantenimiento:** El costo de mantenimiento representa entre **66.4%** y **69.9%** del costo operativo total en el periodo (máximo de **$1.513 mill.** en 2023 y **$1.379 mill.** en 2024).
+- **Margen Operativo y Unidades Líderes:** El margen operativo se mantiene sólido entre **$95.01 mill.** y **$95.70 mill.**, con los mayores costos operativos por camión encabezados por `TRK00041` ($42.35 mil en 2022), `TRK00108` ($43.34 mil en 2023) y `TRK00040` ($38.98 mil en 2024).
 ---
 
 ## 🗂️ Estructura del Repositorio
