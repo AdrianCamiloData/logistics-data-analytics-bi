@@ -121,11 +121,11 @@ erDiagram
     }
     DRIVER_MONTHLY_METRICS {
         string driver_id PK
-        string month PK
+        string month FK
     }
     TRUCK_UTILIZATION_METRICS {
         string truck_id PK
-        string month PK
+        string month FK
     }
 ```
 🛠️ Stack Tecnológico y Métricas Clave (DAX)
